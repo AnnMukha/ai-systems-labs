@@ -1,4 +1,4 @@
-# Artificial Intelligence Systems — Laboratory Works
+# Artificial Intelligence Systems — Coursework
 
 A repository of practical laboratory assignments for the **Artificial Intelligence Systems** course at Zhytomyr Polytechnic State University.
 
@@ -10,6 +10,12 @@ The coursework explores machine learning fundamentals, neural networks, language
 | --- | --- | --- |
 | 01 | [Core Libraries and Linear Learning Models](lab1/) | Completed |
 | 02 | [From Raw Data to Neural Networks](lab2/) | Completed |
+
+## Module control works
+
+| No. | Topic | Status |
+| --- | --- | --- |
+| 01 | [AI Lecture Summarizer](mkr1/) | Completed |
 
 ## Laboratory 1 — Core Libraries and Linear Learning Models
 
@@ -101,6 +107,23 @@ ai-systems-labs/
 ```
 
 Additional laboratory directories will be added as the coursework progresses.
+
+
+## Module Control Work 1 — AI Lecture Summarizer
+
+**AI Lecture Summarizer** is an AI-powered application designed to automate the summarization of Ukrainian-language lecture materials and reduce the time required to prepare study notes.
+
+The project includes an initial abstractive summarization approach and an improved extractive summarization algorithm based on sentence embeddings and cosine similarity.
+
+The solution uses Python, PyTorch, Hugging Face Transformers, and the `ukr-models/uk-summarizer` model in Google Colab without paid APIs.
+
+Experimental results demonstrate a reduction in average processing time from 82.00 to 2.43 seconds across three test texts, representing a 97.04% improvement in processing speed as measured by time reduction.
+
+- [Module control work report](mkr1/report.md)
+- [Project description and execution instructions](mkr1/solution/README.md)
+- [Jupyter notebook](mkr1/solution/lecture_summarizer.ipynb)
+- [Testing and evaluation screenshots](mkr1/evidence/)
+- [Video demonstration](mkr1/demo.mp4)
 
 ## Running the notebooks
 
