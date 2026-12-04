@@ -34,3 +34,6 @@ runs/
 # Gradio
 .gradio/
 flagged/
+
+# Required TensorBoard logs for Lab 2
+!/lab2/runs/
